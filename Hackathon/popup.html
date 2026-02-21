@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Snippet Saver</title>
+  <style>
+    body {
+      width: 300px;
+      font-family: Arial;
+      padding: 10px;
+    }
+
+    textarea {
+      width: 100%;
+      height: 60px;
+    }
+
+    button {
+      margin-top: 5px;
+      padding: 5px;
+      width: 100%;
+      background: green;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+
+    ul {
+      margin-top: 10px;
+      padding: 0;
+      list-style: none;
+    }
+
+    li {
+      background: #f2f2f2;
+      margin-top: 5px;
+      padding: 5px;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+
+  <h3>Snippet Saver</h3>
+
+  <textarea id="snippetInput" placeholder="Write your snippet here..."></textarea>
+  <button id="saveBtn">Save Snippet</button>
+
+  <ul id="snippetList"></ul>
+
+  <script src="popup.js"></script>
+
+</body>
+</html>

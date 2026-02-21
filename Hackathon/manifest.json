@@ -1,0 +1,12 @@
+   {
+    "name": "Snippet Saver",
+    "version": "1.0",
+    "manifest_version": 3,
+    "description": "Save and manage text snippets easily",
+    "permissions": [
+        "storage"
+    ],
+    "action": {
+        "default_popup": "popup.html"
+    }
+}
